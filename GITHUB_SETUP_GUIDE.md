@@ -41,7 +41,7 @@ Once you have your GitHub repository URL, run this command in the terminal:
 
 ```powershell
 cd c:\Users\HP\Desktop\WHITESTONESMARKET
-git remote add origin https://github.com/YOUR_USERNAME/whitestones-markets.git
+git remote add origin gh repo clone owaiwillie2-hue/whitestones
 ```
 
 **Replace**:
